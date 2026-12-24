@@ -135,7 +135,7 @@ uv run --extra cli twine check dist/*
 
 Integration tests run LangChain's sandbox contract suite against real Agent37 instances and delete test instances afterward. They spend real workspace balance. No emulators or mocked API responses are used.
 
-Seven upstream assertions are marked as strict expected failures: the suite expects [relative paths and rejected file overwrites](https://github.com/langchain-ai/langchain/issues/41511), plus [directory matches](https://github.com/langchain-ai/langchain/issues/39948). Current Deep Agents returns absolute paths and files only, and allows overwrites. Separate live tests verify these current contracts. These markers must be removed when the upstream tests are corrected; an unexpected pass fails CI.
+Seven upstream assertions are marked as strict expected failures: the suite expects [relative paths and rejected file overwrites](https://github.com/langchain-ai/langchain/issues/41511), plus [directory matches](https://github.com/langchain-ai/langchain/issues/39948). Current Deep Agents returns absolute paths and files only, and allows overwrites. Separate live tests verify these current contracts. These markers must be removed when the upstream tests are corrected; an unexpected pass fails the run.
 
 ## Releases
 
